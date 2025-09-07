@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "r1": {
+      "type": "image-with-text",
+      "settings": {
+        "heading": "About Mor\u00ed",
+        "text": "Born in Florida, crafted for everywhere. Mor\u00ed focuses on foundational pieces \u2014 clean lines, neutral palettes, and second\u2011skin fabrics.",
+        "button_label": "Shop now",
+        "button_link": "/collections/all"
+      }
+    }
+  },
+  "order": [
+    "r1"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "lb": {
+      "type": "collage-lookbook",
+      "settings": {
+        "title": "Lookbook"
+      },
+      "blocks": {}
+    }
+  },
+  "order": [
+    "lb"
+  ]
+}

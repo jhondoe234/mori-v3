@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "sg": {
+      "type": "size-guide",
+      "settings": {
+        "title": "Size guide"
+      }
+    }
+  },
+  "order": [
+    "sg"
+  ]
+}

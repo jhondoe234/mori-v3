@@ -9,33 +9,27 @@
       },
       {
         "type": "text",
-        "id": "primary_color",
-        "label": "Primary color (hex)",
-        "default": "#000000"
-      },
-      {
-        "type": "text",
-        "id": "accent_color",
-        "label": "Accent color (hex)",
-        "default": "#111111"
-      },
-      {
-        "type": "text",
         "id": "instagram_url",
         "label": "Instagram URL",
         "default": ""
       },
       {
         "type": "text",
-        "id": "twitter_url",
-        "label": "Twitter URL",
+        "id": "tiktok_url",
+        "label": "TikTok URL",
         "default": ""
       },
       {
         "type": "text",
-        "id": "email",
-        "label": "Contact email",
+        "id": "x_url",
+        "label": "X (Twitter) URL",
         "default": ""
+      },
+      {
+        "type": "text",
+        "id": "support_email",
+        "label": "Support email",
+        "default": "hello@example.com"
       }
     ]
   }

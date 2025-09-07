@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "title": "FAQ"
+      },
+      "blocks": {}
+    }
+  },
+  "order": [
+    "faq"
+  ]
+}
