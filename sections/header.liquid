@@ -1,0 +1,31 @@
+<header class="mori-header">
+  <div class="mori-header__bar">
+    <a href="{{ routes.root_url }}" class="mori-logo" aria-label="{{ shop.name }} home">
+      {% if settings.logo != blank %}
+        <img src="{{ settings.logo | img_url: '200x' }}" alt="{{ shop.name }} logo">
+      {% else %}
+        <span>morí</span>
+      {% endif %}
+    </a>
+    <nav class="mori-nav mori-nav--desktop">
+      {% assign menu = linklists.main-menu %}
+      {% if menu != blank %}
+        {% for link in menu.links %}
+          <a href="{{ link.url }}" class="mori-nav__link">{{ link.title }}</a>
+        {% endfor %}
+      {% endif %}
+    </nav>
+    <div class="mori-actions">
+      <a href="{{ routes.cart_url }}" class="mori-icon" aria-label="Cart">👜</a>
+      <button id="mori-burger" class="mori-burger" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+  <nav id="mori-mobile" class="mori-nav mori-nav--mobile" hidden>
+    {% assign menu = linklists.main-menu %}
+    {% if menu != blank %}
+      {% for link in menu.links %}
+        <a href="{{ link.url }}" class="mori-nav__mobileLink">{{ link.title }}</a>
+      {% endfor %}
+    {% endif %}
+  </nav>
+</header>

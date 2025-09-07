@@ -1,0 +1,26 @@
+<section class="mori-newsletter">
+  <h3 class="mori-news__title">{{ section.settings.heading }}</h3>
+  {%- form 'customer', id: 'ContactFooter' -%}
+    <input type="hidden" name="contact[tags]" value="newsletter">
+    <div class="mori-news__row">
+      <input class="mori-input" type="email" name="contact[email]" required placeholder="you@domain.com">
+      <button class="mori-btn mori-btn--primary" type="submit">{{ section.settings.button_label }}</button>
+    </div>
+    {% if form.posted_successfully? %}
+      <p class="mori-news__success">Thanks! Check your inbox.</p>
+    {% endif %}
+    {% if form.errors %}
+      <p class="mori-news__error">{{ form.errors | default_errors }}</p>
+    {% endif %}
+  {%- endform -%}
+  {% schema %}
+  {
+    "name": "Newsletter",
+    "settings": [
+      { "type": "text", "id": "heading", "label": "Heading", "default": "Stay in the loop" },
+      { "type": "text", "id": "button_label", "label": "Button label", "default": "Join" }
+    ],
+    "presets": [{ "name": "Newsletter" }]
+  }
+  {% endschema %}
+</section>

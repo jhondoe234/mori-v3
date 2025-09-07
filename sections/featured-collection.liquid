@@ -1,0 +1,39 @@
+<section class="mori-featured">
+  <div class="mori-featured__header">
+    <h2 class="mori-featured__title">{{ section.settings.title }}</h2>
+    {% if section.settings.view_all_link != blank %}
+      <a href="{{ section.settings.view_all_link }}" class="mori-featured__all">View all</a>
+    {% endif %}
+  </div>
+  <div class="mori-grid">
+    {% if section.settings.collection != blank %}
+      {% for product in collections[section.settings.collection].products limit: section.settings.limit %}
+        <a href="{{ product.url }}" class="mori-card">
+          <div class="mori-card__media">
+            {% if product.featured_image %}
+              <img src="{{ product.featured_image | img_url: '600x' }}" alt="{{ product.title }}">
+            {% endif %}
+          </div>
+          <div class="mori-card__meta">
+            <span class="mori-card__title">{{ product.title }}</span>
+            <span class="mori-card__price">{% render 'price', product: product %}</span>
+          </div>
+        </a>
+      {% endfor %}
+    {% else %}
+      <p>Add a collection in the section settings to show products.</p>
+    {% endif %}
+  </div>
+  {% schema %}
+  {
+    "name": "Featured collection",
+    "settings": [
+      { "type": "text", "id": "title", "label": "Title", "default": "Featured" },
+      { "type": "collection", "id": "collection", "label": "Collection" },
+      { "type": "range", "id": "limit", "label": "Products to show", "min": 2, "max": 12, "step": 1, "default": 8 },
+      { "type": "url", "id": "view_all_link", "label": "View all link" }
+    ],
+    "presets": [{ "name": "Featured collection" }]
+  }
+  {% endschema %}
+</section>

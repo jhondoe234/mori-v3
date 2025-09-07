@@ -1,0 +1,36 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "heading": "Essentials for the modern silhouette.",
+        "subtext": "Minimal layers. Neutral tones. Second-skin fabrics.",
+        "primary_label": "Shop the drop",
+        "primary_link": "/collections/all",
+        "secondary_label": "View lookbook",
+        "secondary_link": "/collections/all"
+      }
+    },
+    "featured": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Featured",
+        "collection": "",
+        "limit": 8,
+        "view_all_link": "/collections/all"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "heading": "Stay in the loop",
+        "button_label": "Join"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "featured",
+    "newsletter"
+  ]
+}

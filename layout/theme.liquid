@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page_title }} – {{ shop.name }}</title>
+    {{ content_for_header }}
+    <link href="{{ 'theme.css' | asset_url }}" rel="stylesheet">
+    <script defer src="{{ 'theme.js' | asset_url }}"></script>
+  </head>
+  <body class="mori-body">
+    {% section 'header' %}
+    <div id="mori-splash" class="mori-splash" aria-label="Loading Morí" aria-hidden="true">
+      {% if settings.logo != blank %}
+        <img src="{{ settings.logo | img_url: '200x' }}" alt="{{ shop.name }} logo" class="mori-splash__logo">
+      {% else %}
+        <span class="mori-splash__wordmark">morí</span>
+      {% endif %}
+    </div>
+    <main id="MainContent" class="content-for-layout" role="main">
+      {{ content_for_layout }}
+    </main>
+    {% section 'footer' %}
+  </body>
+</html>
