@@ -1,14 +1,14 @@
 {
   "sections": {
-    "hero": {
-      "type": "hero",
+    "video_hero": {
+      "type": "video-hero",
       "settings": {
         "heading": "Essentials for the modern silhouette.",
-        "subtext": "Minimal layers. Neutral tones. Second-skin fabrics.",
-        "primary_label": "Shop the drop",
+        "text": "Minimal layers. Neutral tones. Second\u2011skin fabrics.",
+        "primary_label": "Shop now",
         "primary_link": "/collections/all",
-        "secondary_label": "View lookbook",
-        "secondary_link": "/collections/all"
+        "secondary_label": "Lookbook",
+        "secondary_link": "/pages/lookbook"
       }
     },
     "featured": {
@@ -20,17 +20,27 @@
         "view_all_link": "/collections/all"
       }
     },
+    "image_with_text": {
+      "type": "image-with-text",
+      "settings": {
+        "heading": "Confidence in quiet luxury",
+        "text": "Foundational pieces that move with you \u2014 crafted in soft, form\u2011skimming fabrics.",
+        "button_label": "About mor\u00ed",
+        "button_link": "/pages/about"
+      }
+    },
     "newsletter": {
       "type": "newsletter",
       "settings": {
-        "heading": "Stay in the loop",
+        "heading": "Be first to new drops",
         "button_label": "Join"
       }
     }
   },
   "order": [
-    "hero",
+    "video_hero",
     "featured",
+    "image_with_text",
     "newsletter"
   ]
 }

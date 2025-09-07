@@ -1,6 +1,1 @@
-{% if product.compare_at_price > product.price %}
-  <span class="mori-price mori-price--sale">{{ product.price | money }}</span>
-  <s class="mori-price mori-price--compare">{{ product.compare_at_price | money }}</s>
-{% else %}
-  <span class="mori-price">{{ product.price | money }}</span>
-{% endif %}
+{% if product.compare_at_price > product.price %}<span class="price" style="color:#ef4444">{{ product.price | money }}</span><s class="price" style="color:var(--muted);margin-left:6px">{{ product.compare_at_price | money }}</s>{% else %}<span class="price">{{ product.price | money }}</span>{% endif %}

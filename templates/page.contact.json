@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "c": {
+      "type": "contact",
+      "settings": {
+        "title": "Contact",
+        "button_label": "Send"
+      }
+    }
+  },
+  "order": [
+    "c"
+  ]
+}
